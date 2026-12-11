@@ -68,6 +68,8 @@ vim.api.nvim_create_autocmd("FileType", {
       { "<leader>cT",  "<cmd>CoqToTop<cr>",          desc = "Check Buffer",    buffer = buf },
       { "<leader>cG",  "<cmd>CoqJumpToEnd<cr>",      desc = "Jump to End",     buffer = buf },
       { "<leader>cg",  "<cmd>CoqGotoDef<cr>",        desc = "Go to Definition", buffer = buf },
+      { "<leader>cf",  "zM",                         desc = "Fold All Proofs",   buffer = buf },
+      { "<leader>cu",  "zR",                         desc = "Unfold All Proofs", buffer = buf },
     })
   end,
 })
