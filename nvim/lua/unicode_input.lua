@@ -25,7 +25,7 @@ M.symbols = {
   -- logic
   forall = "∀", exists = "∃", nexists = "∄", neg = "¬", lnot = "¬",
   land = "∧", wedge = "∧", lor = "∨", vee = "∨", top = "⊤", bot = "⊥",
-  vdash = "⊢", dashv = "⊣", models = "⊨",
+  vdash = "⊢", nvdash = "⊬", dashv = "⊣", models = "⊨",
   -- arrows
   rightarrow = "→", leftarrow = "←", gets = "←", leftrightarrow = "↔",
   Rightarrow = "⇒", implies = "⇒", Leftrightarrow = "⇔", mapsto = "↦",
